@@ -131,6 +131,50 @@ const sirenLearnings = [
   "Dedicated sections for security tools and learning resources",
 ];
 
+// — Explorations individual screens —
+const explorationScreens = [
+  {
+    img: "/case-studies/cyberboxx/exploration-01.png",
+    alt: "Exploration 01 screen",
+    caption: "Exploration 01",
+  },
+  {
+    img: "/case-studies/cyberboxx/exploration-02.png",
+    alt: "Exploration 02 screen",
+    caption: "Exploration 02",
+  },
+  {
+    img: "/case-studies/cyberboxx/exploration-03.png",
+    alt: "Exploration 03 screen",
+    caption: "Exploration 03",
+  },
+  {
+    img: "/case-studies/cyberboxx/exploration-04.png",
+    alt: "Exploration 04 screen",
+    caption: "Exploration 04",
+  },
+  {
+    img: "/case-studies/cyberboxx/exploration-05.png",
+    alt: "Exploration 05 screen",
+    caption: "Exploration 05",
+  },
+  {
+    img: "/case-studies/cyberboxx/exploration-06.png",
+    alt: "Exploration 06 screen",
+    caption: "Exploration 06",
+  },
+  {
+    img: "/case-studies/cyberboxx/exploration-07.png",
+    alt: "Exploration 07 screen",
+    caption: "Exploration 07",
+  },
+  {
+    img: "/case-studies/cyberboxx/exploration-08.png",
+    alt: "Exploration 08 screen",
+    caption: "Exploration 08",
+  },
+];
+
 // — FTUE comparison —
 const ftueScreens = [
   {
@@ -148,11 +192,6 @@ const ftueScreens = [
 const ftueImprovements = [
   "Personalized greeting with an animated shield symbolizing continuous protection",
   "One clear primary action to start the security check",
-  "Prioritized additional safety tools for easier access",
-  "Direct WhatsApp support for guidance and assistance",
-  "Simplified complex terminology",
-  "Dedicated Learn section with engaging, easy to explore content formats",
-  "Added a trust indicator to build credibility",
 ];
 
 // — User with score comparison —
@@ -174,6 +213,10 @@ const scoreImprovements = [
   "Simplified complex terminology",
   "Critical risks are surfaced first",
   "Added a clear CTA to view detailed breach risks",
+  "Prioritized additional safety tools for easier access",
+  "Direct WhatsApp support for guidance and assistance",
+  "Dedicated Learn section with engaging, easy to explore content formats",
+  "Added a trust indicator to build credibility",
 ];
 
 // — Risk Report comparison —
@@ -220,16 +263,6 @@ const identityMonitoringImprovements = [
 // — Learn experience individual screens —
 const learnScreens = [
   {
-    img: "/case-studies/cyberboxx/learn-otp-scam.png",
-    alt: "OTP scam screen",
-    caption: "OTP scam",
-  },
-  {
-    img: "/case-studies/cyberboxx/learn-fake-arrest.png",
-    alt: "Fake arrest scam screen",
-    caption: "Audio Quiz",
-  },
-  {
     img: "/case-studies/cyberboxx/learn-fake-arrest-2.png",
     alt: "Fake arrest scam screen variant 2",
     caption: "Mock fake arrest",
@@ -238,6 +271,16 @@ const learnScreens = [
     img: "/case-studies/cyberboxx/learn-fake-arrest-interactive.png",
     alt: "Fake arrest scam interactive screen",
     caption: "Mock fake arrest interaction",
+  },
+  {
+    img: "/case-studies/cyberboxx/learn-otp-scam.png",
+    alt: "OTP scam screen",
+    caption: "OTP scam",
+  },
+  {
+    img: "/case-studies/cyberboxx/learn-fake-arrest.png",
+    alt: "Fake arrest scam screen",
+    caption: "Audio Quiz",
   },
   {
     img: "/case-studies/cyberboxx/learn-story.png",
@@ -266,50 +309,6 @@ const learnScenarios = [
   "OTP scam: 62000 gone from her account because she shared OTP to a fake bank executive on a call.",
   "Net banking deactivation scam",
   "21 din mein pesa double",
-];
-
-// — Explorations individual screens —
-const explorationScreens = [
-  {
-    img: "/case-studies/cyberboxx/exploration-01.png",
-    alt: "Exploration 01 screen",
-    caption: "Exploration 01",
-  },
-  {
-    img: "/case-studies/cyberboxx/exploration-02.png",
-    alt: "Exploration 02 screen",
-    caption: "Exploration 02",
-  },
-  {
-    img: "/case-studies/cyberboxx/exploration-03.png",
-    alt: "Exploration 03 screen",
-    caption: "Exploration 03",
-  },
-  {
-    img: "/case-studies/cyberboxx/exploration-04.png",
-    alt: "Exploration 04 screen",
-    caption: "Exploration 04",
-  },
-  {
-    img: "/case-studies/cyberboxx/exploration-05.png",
-    alt: "Exploration 05 screen",
-    caption: "Exploration 05",
-  },
-  {
-    img: "/case-studies/cyberboxx/exploration-06.png",
-    alt: "Exploration 06 screen",
-    caption: "Exploration 06",
-  },
-  {
-    img: "/case-studies/cyberboxx/exploration-07.png",
-    alt: "Exploration 07 screen",
-    caption: "Exploration 07",
-  },
-  {
-    img: "/case-studies/cyberboxx/exploration-08.png",
-    alt: "Exploration 08 screen",
-    caption: "Exploration 08",
-  },
 ];
 
 const learnExplorations = [
@@ -587,6 +586,29 @@ const learnExplorations = [
       </section>
     </FadeIn>
 
+    <!-- ─────────── Explorations (moved after Competitive Analysis) ─────────── -->
+    <FadeIn>
+      <section class="px-4 pb-[72px] md:px-[60px]">
+        <div class="flex flex-col gap-6">
+          <div class="flex flex-col gap-3">
+            <TextBlock variant="section-title">Explorations</TextBlock>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 items-start">
+            {explorationScreens.map((screen) => (
+              <div class="w-full overflow-hidden rounded-2xl bg-grey-200 border border-divider">
+                <img
+                  src={screen.img}
+                  alt={screen.alt}
+                  class="block h-auto w-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </FadeIn>
+
     <!-- ─────────── FTUE (Current vs Proposed + sticky Improvements card in 3rd col) ─────────── -->
     <FadeIn>
       <section class="px-4 pb-[72px] md:px-[60px]">
@@ -737,7 +759,7 @@ const learnExplorations = [
       </section>
     </FadeIn>
 
-    <!-- ─────────── Learn experience (images on next row, learning card removed) ─────────── -->
+    <!-- ─────────── Learn experience (Mock fake arrest screens first) ─────────── -->
     <FadeIn>
       <section class="px-4 pb-[72px] md:px-[60px]">
         <div class="flex flex-col gap-6">
@@ -758,29 +780,6 @@ const learnExplorations = [
                 <p class="text-[12px] leading-[1.5] text-[#5a5a5a] text-center">
                   {screen.caption}
                 </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-    </FadeIn>
-
-    <!-- ─────────── Explorations (images on next row, learning card & captions removed) ─────────── -->
-    <FadeIn>
-      <section class="px-4 pb-[72px] md:px-[60px]">
-        <div class="flex flex-col gap-6">
-          <div class="flex flex-col gap-3">
-            <TextBlock variant="section-title">Explorations</TextBlock>
-          </div>
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 items-start">
-            {explorationScreens.map((screen) => (
-              <div class="w-full overflow-hidden rounded-2xl bg-grey-200 border border-divider">
-                <img
-                  src={screen.img}
-                  alt={screen.alt}
-                  class="block h-auto w-full object-cover"
-                  loading="lazy"
-                />
               </div>
             ))}
           </div>
