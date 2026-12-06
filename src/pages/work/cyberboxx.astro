@@ -304,20 +304,20 @@ const learnScreens = [
   },
 ];
 
-const learnScenarios = [
-  "Fake arrest scam",
-  "OTP scam: 62000 gone from her account because she shared OTP to a fake bank executive on a call.",
-  "Net banking deactivation scam",
-  "21 din mein pesa double",
-];
-
-const learnExplorations = [
-  "Image Story",
-  "Interaction Video",
-  "Audio Quiz",
-  "Poll",
-  "Spot the Red Flag(s)",
-  "MCQ",
+// — Conclusion learnings —
+const conclusionPoints = [
+  {
+    title: "Design is iterative:",
+    body: "I learned that design is not a linear process. Clarity develops gradually as we explore and refine ideas.",
+  },
+  {
+    title: "Collaboration matters:",
+    body: "Working with the engineering team helped me understand their workflows and technical constraints, which required several rounds of feedback and design changes.",
+  },
+  {
+    title: "Overall learning:",
+    body: "It was my first real project and a great experience that gave me practical insight into the design process and teamwork.",
+  },
 ];
 ---
 
@@ -787,17 +787,21 @@ const learnExplorations = [
       </section>
     </FadeIn>
 
-    <!-- ─────────── Conclusion (similar to Overview) ─────────── -->
+    <!-- ─────────── Conclusion ─────────── -->
     <FadeIn>
       <section class="px-4 pb-[72px] md:px-[60px]">
         <div class="flex flex-col gap-3 md:flex-row md:gap-8 md:items-start">
           <div class="md:w-[280px] md:shrink-0">
             <TextBlock variant="section-title">Conclusion</TextBlock>
           </div>
-          <div class="md:flex-1 flex flex-col gap-3">
-            <TextBlock variant="body-lg" class="!text-[20px] !font-normal">
-              This project taught me that showing users what's wrong isn't enough; they also need to know what to do next. I learned to turn complex security information into clear priorities and practical actions, while balancing user needs with business and technical constraints.
-            </TextBlock>
+          <div class="md:flex-1">
+            <ul class="list-disc pl-6 flex flex-col gap-4 text-[20px] font-normal leading-[1.5] text-ink-2">
+              {conclusionPoints.map((point) => (
+                <li>
+                  <span class="font-medium text-ink-3">{point.title}</span> {point.body}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
